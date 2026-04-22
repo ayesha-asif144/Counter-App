@@ -1,0 +1,37 @@
+body{
+    display: flex;
+    background-color:paleturquoise;
+    justify-content: center;
+    align-items: center;
+}
+#counter{
+    color: black;
+    font-size: 25px;
+}
+#count{
+    color:rgb(7, 121, 7);
+    font-size: 40px;
+     text-shadow: 2px 5px 8px rgb(101, 116, 9);
+
+}
+button{
+    margin: 10px;
+    padding: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: palegreen;
+}
+.container{
+    border: 1px solid black;
+    border-radius: 5px;
+    height: 500px;
+    width: 500px;
+    background-color: paleturquoise;
+    margin-top: 65px;
+    box-shadow: 0px 8px 30px rgb(8, 212, 8);
+}
+h1{
+    text-shadow: 0px 8px 30px rgb(212, 209, 8);
+}
